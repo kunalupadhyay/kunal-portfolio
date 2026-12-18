@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kunal — AI &amp; Technology Enthusiast</title>
+  <meta name="description" content="Personal portfolio of Kunal, an AI &amp; Technology Enthusiast exploring AI research, automation, website development, AI agents, and content production." />
+  <meta property="og:title" content="Kunal — AI &amp; Technology Enthusiast" />
+  <meta property="og:description" content="Personal portfolio of Kunal, focusing on AI research &amp; automation, website development, AI agents for personal business, and content &amp; video production." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Kunal</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills &amp; Focus</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Collaborate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Kunal</h1>
+        <p class="subtitle">AI &amp; Technology Enthusiast</p>
+        <p class="hero-desc">Exploring practical AI workflows, lightweight web development, and structured digital content systems.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Collaborate</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I am Kunal, an AI &amp; Technology Enthusiast focused on building practical, lightweight systems that combine AI research, automation, and web development.</p>
+            <p>My current work centers on organizing personal AI workflows, developing clean web interfaces, and turning structured research into clear content and video plans.</p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <h3>Focus</h3>
+              <p>AI Workflows &amp; Web Development</p>
+            </div>
+            <div class="highlight-card">
+              <h3>Approach</h3>
+              <p>Lightweight, Practical &amp; Structured</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Focus Areas</h2>
+        <div class="cards-grid skills-grid">
+          <article class="card">
+            <h3>AI Research &amp; Automation</h3>
+            <p>Structured multi-source research, fact verification, and practical workflow automation.</p>
+          </article>
+          <article class="card">
+            <h3>Website Development</h3>
+            <p>Clean, responsive frontend interfaces built with semantic HTML, CSS, and vanilla JavaScript.</p>
+          </article>
+          <article class="card">
+            <h3>AI Agents for Personal Business</h3>
+            <p>Designing modular, file-based AI department systems and reusable knowledge workflows.</p>
+          </article>
+          <article class="card">
+            <h3>Content &amp; Video Production</h3>
+            <p>Transforming verified research into structured scripts, storyboards, and production plans.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects Showcase</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="content">Content</button>
+          <button class="filter-btn" data-filter="other">Other</button>
+        </div>
+        <div class="cards-grid" id="projectsGrid">
+          <article class="card project-card" data-category="other">
+            <span class="tag">AI Systems · In development</span>
+            <h3>Personal AI Studio</h3>
+            <p>A structured, multi-department Personal AI Studio built with specialized workflows, reusable skills, and shared knowledge management.</p>
+          </article>
+          <article class="card project-card" data-category="web">
+            <span class="tag">Web · Built; deployment pending</span>
+            <h3>Personal Portfolio Website</h3>
+            <p>A lightweight, responsive portfolio built with semantic HTML, CSS, and vanilla JavaScript for fast static hosting.</p>
+          </article>
+          <article class="card project-card" data-category="content">
+            <span class="tag">Research · Research completed</span>
+            <h3>AI Video Editing Market Research</h3>
+            <p>A verified market and pricing analysis of AI video editing tools for Indian creators, including regional availability findings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <h2 class="section-title">Collaborate</h2>
+        <p class="contact-intro">Open to thoughtful discussions and collaborations around AI workflows, lightweight web development, and digital content systems.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Kunal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
